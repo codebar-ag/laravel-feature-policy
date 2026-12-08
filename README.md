@@ -12,8 +12,17 @@ Build and apply [`Permissions-Policy`](https://developer.mozilla.org/en-US/docs/
 
 ## Requirements
 
-- PHP 8.5 or 8.6
-- Laravel 13
+| Version | PHP                           | Laravel |
+|---------|-------------------------------|---------|
+| v14.x   | ^8.5 (8.5, 8.6 and later)     | 13      |
+| v13.x   | 8.3.* \| 8.4.* \| 8.5.* \| 8.6.* | ^13.0   |
+
+The current release, v14.x, supports PHP 8.5, 8.6 and later with Laravel 13 only. Applications on PHP 8.3 or 8.4 stay on v13.x.
+
+### Upgrading to v14
+
+Only the requirements changed: v14 needs PHP 8.5 (or 8.6) and Laravel 13. The public API and config are the
+same as in v13.5, so no code changes are needed once your application runs on PHP 8.5.
 
 ## Installation
 
