@@ -14,10 +14,10 @@ Build and apply [`Permissions-Policy`](https://developer.mozilla.org/en-US/docs/
 
 | Version | PHP                           | Laravel |
 |---------|-------------------------------|---------|
-| v14.x   | 8.5, 8.6                      | 13      |
+| v14.x   | ^8.5 (8.5, 8.6 and later)     | 13      |
 | v13.x   | 8.3.* \| 8.4.* \| 8.5.* \| 8.6.* | ^13.0   |
 
-The current release, v14.x, supports PHP 8.5 and 8.6 with Laravel 13 only. Applications on PHP 8.3 or 8.4 stay on v13.x.
+The current release, v14.x, supports PHP 8.5, 8.6 and later with Laravel 13 only. Applications on PHP 8.3 or 8.4 stay on v13.x.
 
 ### Upgrading to v14
 
